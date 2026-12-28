@@ -4,6 +4,8 @@
 
 This is a webpage built for the organization and display of current and future class notes during the Full-Stack Web Development bootcamp.
 
+**Live Site:** https://pleurotusostreatus.github.io/prework-study-guide/
+
 ## Installation
 
 No installation needed.
